@@ -61,7 +61,7 @@ I'm a software engineer with a computer science engineering background who enjoy
 
 ### [Luminara — E-Learning Platform](https://e-learning-frontend-peach.vercel.app)
 
-A full-stack learning platform for course publishing, enrollment, progress tracking, quizzes, and certificates.
+A full-stack learning platform for course publishing, enrollment, progress tracking, quizzes, and certificates. Built collaboratively with a teammate, with roughly equal contributions across the backend, frontend, and recommendation engine.
 
 - Built with the **MERN stack and TypeScript**.
 - Developed a hybrid recommendation engine combining engagement scores, 50-factor SVD, and content-based cosine similarity.
