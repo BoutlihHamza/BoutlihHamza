@@ -11,7 +11,7 @@
 [![Email](https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hamza.boutlih@gmail.com)
 
 </div>
-
+ 
 ## 👋 About Me
 
 Computer Science Engineer and software engineer based in Casablanca. My experience includes Oracle AI Database tooling, Python and Java backend development, cloud platforms, DevOps, and automation.
@@ -93,3 +93,9 @@ Coursework: Software Architecture · Advanced Database Design · Object-Oriented
 ## 🌐 Languages
 
 **Arabic:** Native · **French:** Fluent / Professional · **English:** Fluent / Professional
+
+<div align="center">
+
+![Profile views](https://komarev.com/ghpvc/?username=BoutlihHamza&style=flat-square&color=blue)
+
+</div>
