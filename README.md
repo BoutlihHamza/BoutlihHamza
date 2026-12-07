@@ -12,9 +12,11 @@
 
 </div>
 
-## 📌 About Me
+## 👋 About Me
 
-I'm a software engineer with a computer science engineering background who enjoys turning complex enterprise challenges into practical, reliable solutions. My experience spans backend systems, automation, cloud platforms, and applied AI, with a strong focus on designing reliable, maintainable systems. I currently contribute to the open-source python-oracledb project and apply academic and professional knowledge across software architecture, distributed systems, and database engineering.
+Computer Science Engineer and software engineer based in Casablanca. My experience includes Oracle AI Database tooling, Python and Java backend development, cloud platforms, DevOps, and automation.
+
+During my final-year internship at Oracle, I contributed to the Google Cloud Platform configuration providers for `python-oracledb`. I enjoy building practical solutions, learning new technologies, and helping teams simplify complex systems.
 
 ## 🛠 Tech Stack
 
